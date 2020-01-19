@@ -1,4 +1,4 @@
-![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/SC_OSCString.png)
+![alt text](./images/SC_OSCString.png)
 
 OSCVector creates strings.
 
