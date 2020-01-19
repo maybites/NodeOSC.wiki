@@ -21,7 +21,7 @@ where in the above example
 
 ---
 
-![alt text](https://github.com/maybites/blender.NodeOSC/tree/master/help/assets/NodeCustomMessages.png)
+![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/NodeCustomMessages.png)
 
 * **enable:** enables/disable the use of this handler
 * **+:** copies this handler
