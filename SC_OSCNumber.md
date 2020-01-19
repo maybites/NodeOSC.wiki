@@ -1,4 +1,4 @@
-![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/SC_OSCNumber.png)
+![alt text](./images/SC_OSCNumber.png)
 
 OSCNumber is a general use node for numbers and can pass on single values as floats, ints or angles.
 
