@@ -1,4 +1,4 @@
-![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/AN_OSCList.png)
+![alt text](./images/AN_OSCList.png)
 
 OSCList is a general use node and can handle all sort of messages.
 
