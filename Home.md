@@ -1,5 +1,11 @@
-Settings:
-
-[!(https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/NodeCustomMessages.png)](Server-Settings)
-
-Nodes:
+* [[Server-Settings]]
+* [[Custom-Messages]]
+* [[Node-messages]]
+* [[Nodes]]
+  * [[AnimationNodes]]
+    * [[AN_OSCList]]
+    * [[AN_OSCNumber]]
+  * [[Sorcar]]
+    * [[SC_OSCNumber]]
+    * [[SC_OSCVector]]
+    * [[SC_OSCString]]
