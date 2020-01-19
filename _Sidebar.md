@@ -1,3 +1,3 @@
-[[Server-Settings]]
-[[Custom-Messages]]
-[[Node-messages]]
+* [[Server-Settings]]
+* [[Custom-Messages]]
+* [[Node-messages]]
