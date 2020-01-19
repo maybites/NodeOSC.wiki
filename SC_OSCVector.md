@@ -1,4 +1,4 @@
-![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/SC_OSCVector.png)
+![alt text](./images/SC_OSCVector.png)
 
 OSCVector creates Vectors from a list of arguments
 
