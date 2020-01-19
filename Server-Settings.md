@@ -1,5 +1,3 @@
-### Server settings
-
 ![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/NodeSettings_Stop.png)
 
 * **Start:** Run the OSC server
