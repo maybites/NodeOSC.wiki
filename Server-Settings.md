@@ -12,7 +12,7 @@
 * **Start at Launch:** starts the server when this blender file is loaded. This works only when you save this blender file while the server is **NOT** running.
 
 
-![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/help/assets/NodeSettings_Run.png)
+![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/NodeSettings_Run.png)
 
 * **Monitoring and Error reporting:** If errors occur while receiving OSC messages, they will only show (in blender's message bar) if this is toggled on. Use only for debugging, this is a resource intensive functionality.
 * **Last OSC message:** Shows not mapped OSC messages. Only the pure python server shows the last OSC message.
