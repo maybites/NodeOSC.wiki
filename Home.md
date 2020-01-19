@@ -1,6 +1,6 @@
 ### Server settings
 
-![alt text](./help/assets/NodeSettings_Stop.png)
+![alt text](https://github.com/maybites/blender.NodeOSC/blob/master/help/assets/NodeSettings_Stop.png)
 
 * **Start:** Run the OSC server
 * **PyLiblio:** as an alternative to the pure python server there is the pyliblo c-based OSC server. shows better performance on heavy loads. Only available for Windows and OSX (yet).
