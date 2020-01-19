@@ -1,1 +1,3 @@
-Server-Settings
+[[Server-Settings]]
+[[Custom-Messages]]
+[[Node-messages]]
