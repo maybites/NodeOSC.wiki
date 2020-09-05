@@ -37,7 +37,7 @@ where in the above example
   * `(0, 1, 2)` arg0, arg1 and arg2 are passed on
   * `(3, 0, 1, 2)` reordering the arguments to `arg3 arg0 arg1 arg2`
 * **datapath:** the blender datapath to the property you want to change
-  * from version 1.0.7 onward it is also possible to enter function calls. **property** needs to be empty for this and the message content is ignored.
+  * from version 1.0.8 onward it is also possible to enter function calls. **property** needs to be empty for this and the message content is ignored.
 * **property:** the property that needs to be changed
 * **Create new message handler** does as it says.
 * **Default address** Default address when importing handlers fomr Keying sets
