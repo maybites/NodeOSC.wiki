@@ -26,11 +26,16 @@ the following lines illustrates in python code what NodeOsc is doing behind the 
 ```
 # it creates a variable 'args' containing the tuple from the arguments
 args = ('Cube', 10.0, 15.2, -5.3)
+
+# it creates the range tuple to be used inside the range() function
 rangeTuple = (0, 3, 1)
 
 # it starts a loop with the range values
 for index in range (*rangeTuple):
-    formatTuple = (args[0], index)
+
+    # it creates the format tuple to be used inside the format() function
+    formatTuple = (args[0], index) # here the index value is put into the format tuple
+
     # it applies the format method on the datapath
     datapath = "bpy.data.objects['{0}'].location[{1}]".format(*formatTuple)
 ```
