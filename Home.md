@@ -2,7 +2,7 @@
 * [[Custom-Messages]]
   * [[Simple-Custom-Messages]]
   * [[Format-Custom-Messages]]
-  * [[Looped-Custom-Messages]]
+  * [[Loop-Custom-Messages]]
 * [[Node-messages]]
 * [[Nodes]]
   * [[AnimationNodes]]
