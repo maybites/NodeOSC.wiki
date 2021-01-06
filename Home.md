@@ -1,5 +1,8 @@
 * [[Server-Settings]]
 * [[Custom-Messages]]
+  * [[Simple-Custom-Messages]]
+  * [[Format-Custom-Messages]]
+  * [[Looped-Custom-Messages]]
 * [[Node-messages]]
 * [[Nodes]]
   * [[AnimationNodes]]
