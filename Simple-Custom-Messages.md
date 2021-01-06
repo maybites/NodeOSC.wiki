@@ -18,8 +18,10 @@ where in the above example the args is a tuple with 4 values
 
 ---
 
-In the following example the osc message would look something like this:
+In the following examples the osc message would look something like this:
 
-`/custom/osc/message 4 myTexVvalue 5.63 1`
+`/objects/Cube/location Cube 10.0 15.2 -5.3`
 
 <img src="./images/OscHandlerSimple.png" width="400">
+
+We can see we receive the message on `/objects/Cube/location` and apply the argument on the datapath 'bpy.data.objects['Cube'].location', but since the message contains 4 arguments and the positional information are on the indices 1, 2 and 3, args[idx] is set to '(1, 2, 3)'
