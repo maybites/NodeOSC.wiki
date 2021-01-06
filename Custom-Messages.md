@@ -1,21 +1,4 @@
 Shows the list of the custom OSC handlers. An OSC handler defines what should happen if an OSC message arrives.
-A normal OSC message may look like this:
-
-`/custom/osc/message 4 myTexVvalue 5.63 1`
-
-with the structure
-
-`address args`
-
-where in the above example the args is a tuple with 4 values
-
-* _address_ = /custom/osc/message
-* _arg0_ = 4
-* _arg1_ = 'myTextValue'
-* _arg2_ = 5.63
-* _arg3_ = 1
-
----
 
 **All changes of the OSC handlers will only be applied once the server has been restarted. (This also is true for nodes..)**
 
