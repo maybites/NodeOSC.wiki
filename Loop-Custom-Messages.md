@@ -9,15 +9,17 @@ To expand on the previous example and working with an osc message whose argument
 
 We can see we receive the message on `/objects/Variable/location/xyz`. 
 
-However, now we want to use one of the arguments to format the data-path. For this we have to enable 'Format' and the new format-field appears.
+However, now we want to use one of the arguments and the index of the loop to format the data-path. For this we have to enable 'Format' and the new format-field appears.
 
 Relying on [Pythons string format() method](https://www.w3schools.com/python/ref_string_format.asp), we can now take the arguments tuple to format the data-path. Its worthwhile to have a closer loop at this reference.
 
-You can see the format-field says `args[0], index`, which means its first value is the first osc argument (in our case 'Cube') and the second argument is the value of the variable 'index' - more about this one further down.
+You can see the format-field says `args[0], index`, which means its first value is the first osc-argument (in our case 'Cube') and the second argument is the value of the variable 'index' - more about this one further down.
 
 And looking at the data-path more closely: `bpy.data.objects['{0}'].location[{1}]`, there is a `{0}` inside the objects-brackets and a `{0}` inside the location-brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the object-bracket (like in the example before), and we take the second element (in our case the value of 'index') and put it inside the location-bracket.
 
-But we also enable the 'Loop' and the new range-field appears underneath the args[idx]. This is putting the whole format and evaluation sequence through an additional loop. [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
+But we also need to enable the 'Loop' and this is putting the whole format and evaluation sequence through an additional loop. [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
+
+The new range-field underneath the args[idx] allows us to control the loop. In this case it loops from 0 to 2 (3 - 1) in a 1 step increment.
 
 the following lines illustrates in python code what NodeOsc is doing behind the scene:
 
