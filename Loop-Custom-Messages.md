@@ -17,9 +17,9 @@ You can see the format-field says `args[0], index`, which means its first value 
 
 And looking at the data-path more closely: `bpy.data.objects['{0}'].location[{1}]`, there is a `{0}` inside the objects-brackets and a `{0}` inside the location-brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the object-bracket (like in the example before), and we take the second element (in our case the value of 'index') and put it inside the location-bracket.
 
-But we also need to enable the 'Loop' and this is putting the whole format and evaluation sequence through an additional loop. [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
+But we also need to enable the 'Loop' and this is putting the whole format and evaluation sequence through an additional loop. 
 
-The new range-field underneath the args[idx] allows us to control the loop. In this case it loops from 0 to 2 (3 - 1) in a 1 step increment.
+The new range-field underneath the args[idx] allows us to control the loop. In this case it loops from 0 to 2 (3 - 1) in a 1 step increment. -> [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
 
 the following lines illustrates in python code what NodeOsc is doing behind the scene:
 
