@@ -5,9 +5,9 @@ A normal OSC message may look like this:
 
 with the structure
 
-`address arg0 arg1 arg2 arg3 ...`
+`address args`
 
-where in the above example
+where in the above example the args is a tuple with 4 values
 
 * _address_ = /custom/osc/message
 * _arg0_ = 4
@@ -21,7 +21,7 @@ where in the above example
 
 ---
 
-![alt text](./images/NodeCustomMessages.png)
+<img src="./images/NodeCustomMessages.png" width="400">
 
 * **enable:** enables/disable the use of this handler
 * **+:** copies this handler
