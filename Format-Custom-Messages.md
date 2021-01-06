@@ -6,33 +6,17 @@ The expand on the previous example and working with an osc message whose argumen
 
 <img src="./images/OscHandlerFormat.png" width="400">
 
+
 We can see we receive the message on `/objects/Variable/location`. 
 
-However, now we want to use one of the arguments to format the data-path. For this we have to enable 'Format' and a new text field appears.
+However, now we want to use one of the arguments to format the data-path. For this we have to enable 'Format' and the new format-field appears.
 
 Relying on [Pythons string format() method](https://www.w3schools.com/python/ref_string_format.asp), we can now take the arguments tuple to format the data-path. 
 
-You can see the Format-field says `args`, which stands for the arguments tuple.
+You can see the format-field says `args`, which stands for the arguments tuple.
 
-And looking at the data-path more closely: `bpy.data.objects['{0}'].location`, there is a `{0}` inside the brackets. Which means we take the first element of the arguments tuple ('Cube') and put it inside the brackets, making sure we don't forget the '' on both ends.
+And looking at the data-path more closely: `bpy.data.objects['{0}'].location`, there is a `{0}` inside the brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the brackets, while making sure we don't forget the '' on both ends.
 
+the rest stays the same: the message contains 4 arguments and the positional information are on the indices 1, 2 and 3, args[idx] is set to `(1, 2, 3)`
 
-but since the message contains 4 arguments and the positional information are on the indices 1, 2 and 3, args[idx] is set to `(1, 2, 3)`
-
-with the structure
-
-`address args`
-
-where in the above example the args is a tuple with 4 values
-
-* _address_ = /custom/osc/message
-* _arg0_ = 4
-* _arg1_ = 'myTextValue'
-* _arg2_ = 5.63
-* _arg3_ = 1
-
----
-
-
-
-but we can do even better -> [[Format-Custom-Messages]]
+but we can do even better -> [[Loop-Custom-Messages]]
