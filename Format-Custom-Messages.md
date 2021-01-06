@@ -17,11 +17,18 @@ You can see the format-field says `args`, which stands for the arguments tuple.
 
 And looking at the data-path more closely: `bpy.data.objects['{0}'].location`, there is a `{0}` inside the brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the brackets, while making sure we don't forget the '' on both ends.
 
-the following line illustrates in python code what NodeOsc is doing:
+the following lines illustrates in python code what NodeOsc is doing behind the scene:
 
 ```
+# it creates a variable 'args' containing the tuple from the arguments
 args = ('Cube', 10.0, 15.2, -5.3)
+
+# it applies the format method on the datapath
 datapath = "bpy.data.objects['{0}'].location".format(*args)
+```
+The resulting datapath that is used further on is:
+```
+bpy.data.objects['Cube'].location
 ```
 
 the rest stays the same: the message contains 4 arguments and the positional information are on the indices 1, 2 and 3, args[idx] is set to `(1, 2, 3)`
