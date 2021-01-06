@@ -1,4 +1,4 @@
-<img src="./images/NodeSettings_Stop.png" width="250">
+<img src="./images/NodeSettings_Stop.png" width="400">
 
 * **Start:** Run the OSC server
 * **PythonOsc:** as an alternative to the osc python library there is the python osc library.
@@ -11,7 +11,7 @@
 * **Start at Launch:** starts the server when this blender file is loaded. This works only when you save this blender file while the server is **NOT** running.
 
 
-![alt text](./images/NodeSettings_Run.png=250x)
+<img src="./images/NodeSettings_Run.png" width="400">
 
 * **Monitoring and Error reporting:** If errors occur while receiving OSC messages, they will only show (in blender's message bar) if this is toggled on. Use only for debugging, this is a resource intensive functionality.
 * **Filter repetitions** When sending data, enable filtering repeating messages.
