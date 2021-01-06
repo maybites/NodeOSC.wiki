@@ -1,4 +1,4 @@
-![alt text](./images/NodeSettings_Stop.png=250x)
+<img src="./images/NodeSettings_Stop.png" width="250">
 
 * **Start:** Run the OSC server
 * **PythonOsc:** as an alternative to the osc python library there is the python osc library.
