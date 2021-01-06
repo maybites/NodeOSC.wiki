@@ -1,6 +1,6 @@
 NodeOsc has from Version 2 onwards the ability to dynamically format and loop over the data-path string.
 
-The expand on the previous example and working with an osc message whose arguments are looking the same:
+To expand on the previous example and working with an osc message whose arguments are looking the same:
 
 `/objects/Variable/location/xyz Cube 10.0 15.2 -5.3`
 
