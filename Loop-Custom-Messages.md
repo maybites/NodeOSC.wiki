@@ -19,7 +19,7 @@ And looking at the data-path more closely: `bpy.data.objects['{0}'].location[{1}
 
 But we also need to put the whole format and evaluation sequence through an additional loop, so we have to enable the 'Loop'. 
 
-The new range-field underneath the args[idx] allows us to control the loop. In this case it loops from 0 to 2 (3 - 1) in a 1 step increment. -> [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
+The new range-field underneath the args[idx] allows us to control the loop. In this case it loops from 0 to 2 (3 minus 1) in a 1 step increment. -> [see python loops with range](https://www.w3schools.com/python/gloss_python_for_range.asp)
 
 the following lines illustrates in python code what NodeOsc is doing behind the scene:
 
