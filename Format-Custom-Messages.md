@@ -11,7 +11,7 @@ We can see we receive the message on `/objects/Variable/location`.
 
 However, now we want to use one of the arguments to format the data-path. For this we have to enable 'Format' and the new format-field appears.
 
-Relying on [Pythons string format() method](https://www.w3schools.com/python/ref_string_format.asp), we can now take the arguments tuple to format the data-path. Its worthwhile to have a closer loop at this reference.
+Relying on Pythons string format() method, we can now take the arguments tuple to format the data-path. Its worthwhile to have a closer loop at this [reference](https://www.w3schools.com/python/ref_string_format.asp).
 
 You can see the format-field says `args`, which stands for the arguments tuple.
 
