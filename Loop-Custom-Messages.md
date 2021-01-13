@@ -15,7 +15,7 @@ Relying on Pythons string format() method, we can now take the arguments tuple t
 
 You can see the format-field says `args[0], index`, which means its first value is the first osc-argument (in our case 'Cube') and the second argument is the value of the variable 'index' - more about this one further down.
 
-And looking at the data-path more closely: `bpy.data.objects['{0}'].location[{1}]`, there is a `{0}` inside the objects-brackets and a `{0}` inside the location-brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the object-bracket (like in the example before), and we take the second element (in our case the value of 'index') and put it inside the location-bracket.
+And looking at the data-path more closely: `bpy.data.objects['{0}'].location[{1}]`, there is a `{0}` inside the objects-brackets and a `{1}` inside the location-brackets. Which means we take the first element of the arguments tuple (in our case 'Cube') and put it inside the object-bracket (like in the example before), and we take the second element (in our case the value of 'index') and put it inside the location-bracket.
 
 But we also need to put the whole format and evaluation sequence through an additional loop, so we have to enable the 'Loop'. 
 
