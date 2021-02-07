@@ -34,7 +34,7 @@ rangeTuple = (0, 3, 1)
 for index in range (*rangeTuple):
 
     # it creates the format tuple to be used inside the format() function
-    formatTuple = (args[0], index) # here the index value is put into the format tuple
+    formatTuple = eval('args[0], index') # here the index value is put into the format tuple
 
     # it applies the format method on the datapath
     datapath = "bpy.data.objects['{0}'].location[{1}]".format(*formatTuple)
