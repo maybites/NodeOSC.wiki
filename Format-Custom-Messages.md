@@ -24,10 +24,10 @@ the following lines illustrates in python code what NodeOsc is doing behind the 
 args = ('Cube', 10.0, 15.2, -5.3)
 
 # it evaluate the format used in the next step:
-eFormat = eval('args');
+formatTuple = eval('args');
 
 # it applies the format method on the datapath
-datapath = "bpy.data.objects['{0}'].location".format(*eFormat)
+datapath = "bpy.data.objects['{0}'].location".format(*formatTuple)
 ```
 The resulting datapath that is used further on is:
 ```
