@@ -1,6 +1,7 @@
 * [[Server-Settings]]
 * [[Custom-Messages]]
   * [[Simple-Custom-Messages]]
+  * [[Filter-Custom-Messages]]
   * [[Format-Custom-Messages]]
   * [[Loop-Custom-Messages]]
 * [[Node-messages]]
