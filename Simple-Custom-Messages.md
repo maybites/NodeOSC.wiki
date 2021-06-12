@@ -26,4 +26,4 @@ In the following examples the osc message would look something like this:
 
 We can see we receive the message on `/objects/Cube/location`. We want to apply the arguments on the data-path `bpy.data.objects['Cube'].location`, but since the message contains 4 arguments and the positional information are on the indices 1, 2 and 3, args[idx] is set to `(1, 2, 3)`
 
-but we can do even better -> [[Format-Custom-Messages]]
+but we can do even better -> [[Filter-Custom-Messages]]
