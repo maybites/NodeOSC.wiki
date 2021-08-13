@@ -6,10 +6,10 @@ I’ve put together a animation node for recording values from NodeOSC or anythi
 
 To install:
 
-    Unzip the [file](https://blenderartists.org/uploads/short-url/1i8BaFvO2w2scaM73EevkLQjOJD.zip) in the ‘nodes’ folder of your animation nodes installation.
-    Restart Blender
-    Ctrl + A in the animation nodes window and search for “Record …”
-    The step socket is where you would put the frame number
+* Unzip the [file](https://blenderartists.org/uploads/short-url/1i8BaFvO2w2scaM73EevkLQjOJD.zip) in the ‘nodes’ folder of your animation nodes installation.
+* Restart Blender
+* Ctrl + A in the animation nodes window and search for “Record …”
+* The step socket is where you would put the frame number
 
 # Solution Two ([link](https://blenderartists.org/t/nodeosc-for-controlling-nodes-via-opensoundcontrol/1202179/51)):
 
