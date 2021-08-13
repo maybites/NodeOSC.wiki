@@ -1,6 +1,6 @@
 There is no tool implemented in NodeOSC to record messages, but users have found ways to do this anyway:
 
-* Solution One ([link](https://blenderartists.org/t/nodeosc-for-controlling-nodes-via-opensoundcontrol/1202179/49)):
+# Solution One ([link](https://blenderartists.org/t/nodeosc-for-controlling-nodes-via-opensoundcontrol/1202179/49)):
 
 I’ve put together a animation node for recording values from NodeOSC or anything else (see attachement). It’s far from ideal but does the trick for now.
 
@@ -11,7 +11,7 @@ To install:
     Ctrl + A in the animation nodes window and search for “Record …”
     The step socket is where you would put the frame number
 
-* Solution Two ([link](https://blenderartists.org/t/nodeosc-for-controlling-nodes-via-opensoundcontrol/1202179/51)):
+# Solution Two ([link](https://blenderartists.org/t/nodeosc-for-controlling-nodes-via-opensoundcontrol/1202179/51)):
 
 I found a way to record keyframes with the data coming in from OSC handler (nodeOSC) using keyframes_insert
 
