@@ -1,4 +1,4 @@
-It is possible to execute custom function:
+It is possible to execute custom functions:
 
 <img width="500" alt="custom_function_calls" src="https://user-images.githubusercontent.com/148945/201087218-4ea51517-2c8a-4e9f-bf21-6748f7343d73.png">
 
