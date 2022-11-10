@@ -4,6 +4,7 @@
   * [[Filter-Custom-Messages]]
   * [[Format-Custom-Messages]]
   * [[Loop-Custom-Messages]]
+* [[Custom-Function-Calls]]
 * [[Node-messages]]
 * [[Nodes]]
   * [[AnimationNodes]]
