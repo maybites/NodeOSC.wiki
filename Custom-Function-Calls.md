@@ -1,4 +1,4 @@
-There are now two ways to execute custom functions like this one:
+There are two ways to execute custom functions like this one:
 
 <img width="606" alt="custom_script" src="https://user-images.githubusercontent.com/148945/201088260-349a5379-983c-49c7-a646-a0a897753a64.png">
 
