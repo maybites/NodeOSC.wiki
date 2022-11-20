@@ -13,13 +13,24 @@ Shows the list of the custom OSC handlers. An OSC handler defines what should ha
   * BOTH: sending and listening.
 * **+:** copies this handler
 * **x:** deletes this handler
-* **address:** OSC address
+* **address:** OSC address. Using the Python OSC library (toggle next to the Start button) you can also use asterix (*) inside you address.
+  * **filter:** filter condition for specific address or arguments: 
+    * variable _address_: received osc address
+    * variable _addr_: array with individual address segments - converted to int or floats if applicable
+    * variable _args_: array with arguments
 * **datapath:** the blender datapath to be executed. This works for custom properties, function calls and indices.
+  * **format:** format the datapath with specific variables: 
+    * variable _address_: received osc address
+    * variable _addr_: array with individual address segments - converted to int or floats if applicable
+    * variable _args_: array with arguments
+    * variable _length_: length of arguments array
+    * variable _index_: index when using Loop
 * **arg[idx]:** message argument indices define which arguments should be passed on.
-  * `()` all arguments are passed on
-  * `(2)` only arg2  is passed on
-  * `(0, 1, 2)` arg0, arg1 and arg2 are passed on
-  * `(3, 0, 1, 2)` reordering the arguments to `arg3 arg0 arg1 arg2`
+    * `()` all arguments are passed on
+    * `(2)` only arg2  is passed on
+    * `(0, 1, 2)` arg0, arg1 and arg2 are passed on
+    * `(3, 0, 1, 2)` reordering the arguments to `arg3 arg0 arg1 arg2`
+  * **Loop:** define a loop 
 * **Create new message handler** does as it says.
 * **Default address** Default address when importing handlers fomr Keying sets
 * **Export OSC config** Exports the custom OSC handlers for using in another file
