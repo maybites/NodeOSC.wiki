@@ -13,7 +13,7 @@ Shows the list of the custom OSC handlers. An OSC handler defines what should ha
   * BOTH: sending and listening.
 * **+:** copies this handler
 * **x:** deletes this handler
-* **address:** OSC address. Using the Python OSC library (toggle next to the Start button) you can also use asterix (*) inside you address.
+* **address:** OSC address. Using the Python OSC library (toggle next to the Start button) you can also use asterix (*) inside your address.
   * **filter:** filter condition for specific address or arguments: 
     * variable _address_: received osc address
     * variable _addr_: array with individual address segments - converted to int or floats if applicable
